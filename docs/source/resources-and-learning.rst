@@ -69,49 +69,6 @@ On mobile devices, the directory may be easier to navigate than the table above.
 Current Workshops
 ------------------
 
-Neuroimaging Workflows - General Principles & Best Practices
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Wed Oct 21 11-11:50am -  Semel 27-418/28-221, in-person
-
-**By Robert Welsh**
-
-`View workshop notes here! <https://drive.google.com/file/d/1Ezw9L0QbfCTe0tmDgZwX-jkX0bHF0PBI/view>`_
-
-Topics include:
-
-- Concepts of scientific stewardship, why it matters
-- Study design & protocol planning
-- Data acquisition best practices
-- Quality control
-- Data organization & management
-- Reprocessing & analysis pipelines
-- Compliance & data sharing
-- CCN resources & support
-
-This will be an interactive workshop!
-
-----
-
-HPC (Hoffman2) Fundamentals
-~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-Wed Dec 2 11-11:50am - location Semel 17-256, in-person
-
-**By Haiyan Wang**
-
-`Sign up here! <https://docs.google.com/forms/d/e/1FAIpQLSd-ZHFl-mRyuw0tk9gBuFg88tA-5DMhIMiPSW96ju08rPWjsg/viewform?usp=publish-editor>`_
-
-Topics include:
-
-- Connecting to Hoffman2
-- Setup personal environment on Hoffman2
-- How to request interactive mode, batch mode and use job array
-- How to use modules
-- Mamba and Container
-
-----
-
 Electrophysiology of Brain Dynamics Affinity Group Workshops
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -130,7 +87,50 @@ View the website `here! <https://urldefense.com/v3/__https://sites.google.com/g.
 **Workshop2: Matlab/EEGLAB Workshop on EEG data preprocessing.** 
   This workshop will cover data wrangling and denoising using EEGLAB, a matlab library. We will cover EEGLAB  Prep, which is the Python implementation as well.
   
-- Session 1: TBD (a week or two before session 2)
+- Session 1: Friday April 9th, 2027, 10a-1pm - Zoom
 - Session 2: Friday April 16, 2027, 10a-1pm - Room GH-113
 - Session 3: Friday April 23, 2027, 10a-1pm - Room GH-113
+
+----
+
+HPC (Hoffman2) Fundamentals
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Wed Dec 2 11-11:50am - location Semel 17-256, in-person
+
+**By Haiyan Wang**
+
+Thank you all for attending!
+
+Topics included:
+
+- Connecting to Hoffman2
+- Setup personal environment on Hoffman2
+- How to request interactive mode, batch mode and use job array
+- How to use modules
+- Mamba and Container
+
+----
+
+Neuroimaging Workflows - General Principles & Best Practices
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Wed Oct 21 11-11:50am -  Semel 27-418/28-221, in-person
+
+**By Robert Welsh**
+
+Thank you all for attending! `View workshop notes here! <https://drive.google.com/file/d/1Ezw9L0QbfCTe0tmDgZwX-jkX0bHF0PBI/view>`_
+
+Topics included:
+
+- Concepts of scientific stewardship, why it matters
+- Study design & protocol planning
+- Data acquisition best practices
+- Quality control
+- Data organization & management
+- Reprocessing & analysis pipelines
+- Compliance & data sharing
+- CCN resources & support
+
+This is an interactive workshop!
 
