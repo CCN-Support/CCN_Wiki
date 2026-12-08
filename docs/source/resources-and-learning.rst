@@ -66,7 +66,7 @@ On mobile devices, the directory may be easier to navigate than the table above.
 
 ----
 
-Upcoming Workshops
+Current Workshops
 ------------------
 
 Neuroimaging Workflows - General Principles & Best Practices
@@ -76,7 +76,7 @@ Wed Oct 21 11-11:50am -  Semel 27-418/28-221, in-person
 
 **By Robert Welsh**
 
-`Sign up here! <https://forms.gle/yW8Y6Sn8S4Le4jkD8>`_
+`View workshop notes here! <https://drive.google.com/file/d/1Ezw9L0QbfCTe0tmDgZwX-jkX0bHF0PBI/view>`_
 
 Topics include:
 
