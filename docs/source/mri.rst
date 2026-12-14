@@ -61,11 +61,11 @@ CCN safety certification is achieved using a combination of in-person sessions a
 
 - CCN discourages the practice of having lab members get certified "just in case" when there is no realistic expectation that they will scan routinely. Pursue certification when you expect to begin scanning soon and remain active throughout the year. Regular scanning is critical for the user to remain familiar with safety procedures, problem solving, and emergency protocols.
 - CCN supports the goal of training enough active team members to cover unexpected absences. Please be judicious in deciding which and how many lab members pursue safety certification.
-- Once certified, make an effort to stay active and do not allow months to pass with no scan activity. If you do not scan much or at all after becoming certified, you will need to repeat some or all of the certification process at renewal; see 1.2 :ref:`renew_cert`.
+- Once certified, make an effort to stay active and do not allow months to pass with no scan activity. If you do not scan much or at all after becoming certified, you will need to repeat some or all of the certification process at renewal; see :ref:`renew_cert`.
 
 **How do I renew a previous or expired certification?**
 
-- If you have been actively scanning and your certification is current, follow 1.2 :ref:`renew_cert`.
+- If you have been actively scanning and your certification is current, follow :ref:`renew_cert`.
 - If you have not been regularly scanning or your certification has expired, email ccnsupport@g.ucla.edu. You will need to repeat some or all of the full certification process. Prior experience at CCN or another institution does not replace familiarity with CCN’s current equipment, emergency procedures, and training materials.
 
 **I can log into BruinLearn, but don't see the Staglin Safety course.**
@@ -98,7 +98,7 @@ CCN safety certification is achieved using a combination of in-person sessions a
 
 - Yes, certified users may attend Operations Training as a refresher. Check the BruinLearn calendar and obtain CCN staff permission before signing up. Places are paired with Walkthrough sessions for new trainees, so staff must arrange an additional place for a refresher attendee.
 
-**I am a certified Secondary User and want to become a Primary User, but my lab is currently not scanning (much). Can I obtain Primary User status before my lab resumes regularly scanning??**
+**I am a certified Secondary User and want to become a Primary User, but my lab is currently not scanning (much). Can I obtain Primary User status before my lab resumes regularly scanning?**
 
 - CCN generally discourages seeking Primary User status solely for possible future use, particularly if you are not currently scanning regularly. Contact ccnsupport@g.ucla.edu when you have a realistic timeline for serving as a Primary User. CCN will assess your readiness at that time.
 
