@@ -66,8 +66,45 @@ On mobile devices, the directory may be easier to navigate than the table above.
 
 ----
 
-Current Workshops
+Upcoming Workshops
 ------------------
+
+Hoffman Fundamentals & Working With Slurm
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This workshop will go over fundamentals of computing on UCLA's Hoffman2 cluster and provide an introduction to working with slurm job scheduler.
+
+- Date: Wed 1/27 11-12:30 location TBD
+- Instructor: Haiyan Wang
+- Location: TBD
+
+`Sign-Up <https://urldefense.com/v3/__https://forms.gle/jzXRYz8tCHtp2t7o8__;!!F9wkZZsI-LA!H7h938oe1indSbVV_dscn4ND0pgz_fJbqjzTsyhtJPTyQwAOWXbfP-cURQaS9y-KDyblXTp78TTEF159k5ULVJTvtGCP$>`_
+
+----
+
+ICA for Neuroimaging
+~~~~~~~~~~~~~~~~~~~~
+
+This workshop will cover the fundamentals of independent component analysis as it is applied in neuroimaging applications.
+
+- Date: Wed 2/3 11-12pm
+- Instructor: Ariana Anderson
+- Location: Zoom
+
+`Sign-Up <https://urldefense.com/v3/__https://forms.gle/Cqcf39TMWmcgDym1A__;!!F9wkZZsI-LA!H7h938oe1indSbVV_dscn4ND0pgz_fJbqjzTsyhtJPTyQwAOWXbfP-cURQaS9y-KDyblXTp78TTEF159k5ULVAqoROFp$>`_
+
+----
+
+MR-Data Visualization
+~~~~~~~~~~~~~~~~~~~~~
+
+- Date: Wed 2/24 11-12 - location TBD
+- Instructor: Lucina Uddin
+- Location: TBD
+
+`Sign-Up <https://urldefense.com/v3/__https://forms.gle/w8QMfGtqyW37AULv9__;!!F9wkZZsI-LA!H7h938oe1indSbVV_dscn4ND0pgz_fJbqjzTsyhtJPTyQwAOWXbfP-cURQaS9y-KDyblXTp78TTEF159k5ULVHFgkPYs$>`_
+
+----
 
 Electrophysiology of Brain Dynamics Affinity Group Workshops
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -92,6 +129,9 @@ View the website `here! <https://urldefense.com/v3/__https://sites.google.com/g.
 - Session 3: Friday April 23, 2027, 10a-1pm - Room GH-113
 
 ----
+
+Past Workshops
+------------------
 
 HPC (Hoffman2) Fundamentals
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
